@@ -1,4 +1,28 @@
 # Vendor-Diversity-Enterprise-Supply-Chain-Analysis
+
+# The Producer Concentration & Dependency Index
+*(Vendor Diversity & Enterprise Supply Chain Analysis)*
+
+## The Business Question
+
+> **How heavily reliant is the listening catalog on a concentrated subset of 3rd-party producers, and what is the concentration risk exposure (HHI) if top producers stop releasing music? What is the current impact of each producer?**
+
+## How I Framed It
+
+Instead of looking at my listening history as just a list of songs, I framed it like a **3rd-party vendor supply agreement**—similar to tracking where farm produce comes from and what happens if a key supplier's crop falls short.
+
+* **The Storefront (Artists):** What listeners see on the surface, like the brand name on the shelf.
+* **The 3rd-Party Vendors (Producers):** The behind-the-scenes contributors actually building the tracks.
+* **The Supply (Streams & Songs):** The listening volume (~33K streams across ~6K unique songs) keeping the catalog running.
+
+If one or two key producers suddenly stopped releasing music, how much of the catalog would take a hit—and how concentrated is that reliance right now?
+
+## What the Data Shows
+* **Overall Catalog Status — Low Risk (Diversified):** The catalog has an **HHI Score of 323** (`< 1,500` means diversified rather than overly reliant on one supplier).
+* **Top Producer Share:** Even with a diversified catalog, the **Top 10 producers account for 43.63%** of total streams (Top 25: **54.96%**, Top 50: **63.23%**).
+* **Current Impact by Producer:** **The Alchemist (10.25% SoV)** and **The Neptunes (7.58% SoV)** carry the highest individual shares as anchor producers, followed by **BNYX**, **KAYTRANADA**, and **Pharrell Williams** in the moderate tier.
+* **Single-Producer Reliance:** Measuring each artist's `Max Single-Producer Reliance %` shows which artists lean completely (`100%`) on one producer versus those pulling from a wider mix.
+
 ## Data Sources & Tech Stack
 
 * **Data Sources:** Last.fm, Spotify, [benjaminbenben](https://benjaminbenben.com/lastfm-to-csv/) (CSV exporter), and Genius API
