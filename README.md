@@ -39,7 +39,7 @@ To keep full personal listening history out of the public repository, the `data/
 
 Before building the pipeline, I defined the core business question—measuring catalog concentration and 3rd-party producer reliance using HHI and Pareto analysis—and mapped out the tools required at each stage.
 
-| Stage | Tool | Implementation |
+| Stage | Tool(s) | Implementation |
 | :--- | :--- | :--- |
 | **Stage 1: Scrobble Access** | Last.fm & Spotify | Linked Last.fm to Spotify (6+ months prior) to capture historical listening logs as the base dataset. |
 | **Stage 2: Data Extraction** | benjaminbenben | Exported raw Last.fm listening history into structured CSV files. |
