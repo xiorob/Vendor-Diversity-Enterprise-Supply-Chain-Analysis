@@ -3,7 +3,12 @@
 
 * **Data Sources:** Last.fm, Spotify, [benjaminbenben](https://benjaminbenben.com/lastfm-to-csv/) (CSV exporter), and Genius API
 * **Analysis & Engineering Tools:** PowerShell, Microsoft Excel, Python (Thonny), Microsoft SQL Server (SSMS), and Microsoft Power BI
+## Sample Data (`data/`)
 
+To keep full personal listening history out of the public repository, the `data/` folder contains a 25-row before-and-after sample:
+
+* **[`sample_uncleaned_25rows.csv`](data/sample_uncleaned_25rows.csv):** Raw listening logs for producer credit matching exported from benjaminbenben prior to cleanup and metadata enrichment.
+* **[`sample_cleaned_25rows.csv`](data/sample_cleaned_25rows.csv):** Cleaned 25-row sample after standardization including cleaned characters, combined with new producer credits and existing listening logs geneated from Last.fm.
 ---
 
 ## End-to-End ETL & Analysis Pipeline
