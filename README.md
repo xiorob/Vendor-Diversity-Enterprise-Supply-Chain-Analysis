@@ -1,7 +1,6 @@
 # Vendor-Diversity-Enterprise-Supply-Chain-Analysis
 
-# The Producer Concentration & Dependency Index
-*(Vendor Diversity & Enterprise Supply Chain Analysis)*
+(The Producer Concentration & Dependency Index)
 
 ## The Business Question
 
