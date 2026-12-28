@@ -28,6 +28,7 @@ If one or two key producers suddenly stopped releasing music, how much of the ca
 - **Analysis & Engineering Tools:** PowerShell, Microsoft Excel, Python (Thonny), Microsoft SQL Server (SSMS), and Microsoft Power BI
 
 Visualization Version 1 - Current Concentration Risk Exposure
+![Dashboard](visualization/ProducerDependencyReport.pdf)
 
 Visualization Version 2 (Future Enhancement) - Producer Removal Simulation
 
@@ -78,6 +79,8 @@ python genius_producer_scraper.py input.xlsx output.csv
 ```
 
 ## SQL Server ETL Pipeline (`SpotifyProducer2`)
+
+(`SQL/`)
 
 Once the Python scraper enriched the monthly CSVs with producer credits, the data moved into **Microsoft SQL Server (SSMS)** through a three-phase T-SQL pipeline designed to eliminate redundancy, enforce referential integrity, and power the Power BI dashboard.
 
