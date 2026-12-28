@@ -28,6 +28,7 @@ If one or two key producers suddenly stopped releasing music, how much of the ca
 * **Analysis & Engineering Tools:** PowerShell, Microsoft Excel, Python (Thonny), Microsoft SQL Server (SSMS), and Microsoft Power BI
 
 Visualization Version 1 - Current Concentration Risk Exposure
+
 Visualization Version 2 (Future Enhancement) - Producer Removal Simulation
 
 ## Sample Data (`data/`)
