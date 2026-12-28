@@ -75,6 +75,8 @@ $env:GENIUS_ACCESS_TOKEN="your_token_here"
 # Run the scraper
 python genius_producer_scraper.py input.xlsx output.csv
 
+```
+
 ## SQL Server ETL Pipeline (`SpotifyProducer2`)
 
 Once the Python scraper enriched the monthly CSVs with producer credits, the data moved into **Microsoft SQL Server (SSMS)** through a three-phase T-SQL pipeline designed to eliminate redundancy, enforce referential integrity, and power the Power BI dashboard.
