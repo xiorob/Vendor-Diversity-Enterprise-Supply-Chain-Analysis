@@ -24,7 +24,7 @@ If one or two key producers suddenly stopped releasing music, how much of the ca
 
 ## Data Sources & Tech Stack
 
-- **Data Sources:** Last.fm, Spotify, [benjaminbenben](https://benjaminbenben.com/lastfm-to-csv/) (CSV exporter), and Genius API
+- **Data Sources:** [Last.fm](https://www.last.fm/home), Spotify, [benjaminbenben](https://benjaminbenben.com/lastfm-to-csv/) (CSV exporter), and [Genius API](https://genius.com/api-clients)
 - **Analysis & Engineering Tools:** PowerShell, Microsoft Excel, Python (Thonny), Microsoft SQL Server (SSMS), and Microsoft Power BI
 
 Visualization Version 1 - Current Concentration Risk Exposure
