@@ -1,0 +1,19 @@
+# Secrets & environment variables
+.env
+*.key
+
+# Full datasets & spreadsheets
+*.xlsx
+*.csv
+!data/sample_*.csv
+
+# Python & OS stuff
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# SQL Server local backups/files
+*.bak
+*.mdf
+*.ldf
